@@ -5,19 +5,22 @@
 ***
 
 ## 👋 About Me
-I’m a vibe-coder looking to program real things or learn to code.
+Student & developer working with AI tools.
 Founder & CEO of [Pineapple](https://github.com/PineappleVA).
-You can see my web porfolio [here](https://jaime-gaming.com/),
+You can see my web portfolio [here](https://jaime-gaming.com/).
 
-### HTML
-- My first language and one I still constantly use for games or some projects.
-- I created some games that I share with my school partners.
-### JavaScript
-- Currently, I'm learning this language, but I'm getting good at it.
-### TypeScript
-- Currently, I'm learning this language.
-### Python
-- Currently, I'm learning this language.
+## 🔨 Projects
+- **[Wave](https://github.com/jaime-gaming/Wave)**, a music player where design and user are the most important.
+- **[RNGdle Infinite](https://github.com/jaime-gaming/RNGdle-Infinite)**, roll your number, buy upgrades, repeat.
+- **[jAIgent](https://github.com/jaime-gaming/jAIgent)**, an AI agent (powered through your own APIs) that really works.
+- **Classics**, such as **[snake](https://github.com/jaime-gaming/snake)** or **[minesweeper](https://github.com/jaime-gaming/minesweeper)**
+
+## 🛠️ Tech Stack
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ---
 
 <p align="center">
